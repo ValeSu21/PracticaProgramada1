@@ -1,0 +1,15 @@
+C:\Users\valer\source\repos\PracticaProgramada1\PracticaProgramada1BLL\bin\Debug\net8.0\PracticaProgramada1BLL.deps.json
+C:\Users\valer\source\repos\PracticaProgramada1\PracticaProgramada1BLL\bin\Debug\net8.0\PracticaProgramada1BLL.dll
+C:\Users\valer\source\repos\PracticaProgramada1\PracticaProgramada1BLL\bin\Debug\net8.0\PracticaProgramada1BLL.pdb
+C:\Users\valer\source\repos\PracticaProgramada1\PracticaProgramada1BLL\bin\Debug\net8.0\PracticaProgramada1DAL.dll
+C:\Users\valer\source\repos\PracticaProgramada1\PracticaProgramada1BLL\bin\Debug\net8.0\PracticaProgramada1DAL.pdb
+C:\Users\valer\source\repos\PracticaProgramada1\PracticaProgramada1BLL\obj\Debug\net8.0\PracticaProgramada1BLL.csproj.AssemblyReference.cache
+C:\Users\valer\source\repos\PracticaProgramada1\PracticaProgramada1BLL\obj\Debug\net8.0\PracticaProgramada1BLL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\valer\source\repos\PracticaProgramada1\PracticaProgramada1BLL\obj\Debug\net8.0\PracticaProgramada1BLL.AssemblyInfoInputs.cache
+C:\Users\valer\source\repos\PracticaProgramada1\PracticaProgramada1BLL\obj\Debug\net8.0\PracticaProgramada1BLL.AssemblyInfo.cs
+C:\Users\valer\source\repos\PracticaProgramada1\PracticaProgramada1BLL\obj\Debug\net8.0\PracticaProgramada1BLL.csproj.CoreCompileInputs.cache
+C:\Users\valer\source\repos\PracticaProgramada1\PracticaProgramada1BLL\obj\Debug\net8.0\Practica.DFCA3352.Up2Date
+C:\Users\valer\source\repos\PracticaProgramada1\PracticaProgramada1BLL\obj\Debug\net8.0\PracticaProgramada1BLL.dll
+C:\Users\valer\source\repos\PracticaProgramada1\PracticaProgramada1BLL\obj\Debug\net8.0\refint\PracticaProgramada1BLL.dll
+C:\Users\valer\source\repos\PracticaProgramada1\PracticaProgramada1BLL\obj\Debug\net8.0\PracticaProgramada1BLL.pdb
+C:\Users\valer\source\repos\PracticaProgramada1\PracticaProgramada1BLL\obj\Debug\net8.0\ref\PracticaProgramada1BLL.dll
